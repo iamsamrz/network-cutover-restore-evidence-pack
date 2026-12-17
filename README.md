@@ -32,4 +32,13 @@ For evidence provenance, use reports from a trusted workflow and record the SHA-
 
 Run unit tests with `python3 -m unittest discover -s tests -v`. CI rebuilds the two-site reports from pinned upstream releases and tests edited, missing, and mixed evidence.
 
+CI requires at least 95% combined line and branch coverage for the pack builder and verifier. To check it locally with Python 3.14:
+
+```bash
+python -m pip install coverage==7.15.4
+python -m coverage run --branch --source=evidence_pack -m unittest discover -s tests -v
+python -m coverage json -o coverage.json
+python -c 'import json; raise SystemExit(json.load(open("coverage.json"))["totals"]["percent_covered"] < 95)'
+```
+
 [Changelog](CHANGELOG.md)
