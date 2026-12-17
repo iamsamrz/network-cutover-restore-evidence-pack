@@ -1,0 +1,30 @@
+{
+  "status": "restore_verified",
+  "approval_verdict_sha256": "8afcab3af4500263e25841835c574465438b8d77f4afc5def62c2ee9daacbfd3",
+  "expected_baseline_sha256": "f76802b263223c02233b23d490c3d84a3ef1f7772df3ebdc26ff92de08f3ea30",
+  "active_baseline_sha256": "f76802b263223c02233b23d490c3d84a3ef1f7772df3ebdc26ff92de08f3ea30",
+  "restored_at": "2026-12-20T04:00:00+00:00",
+  "evaluated_at": "2026-12-20T04:03:00+00:00",
+  "report_changes": [],
+  "open_checks": [],
+  "checks": [
+    {
+      "check": "Site A routing neighbor",
+      "status": "pass",
+      "reason": "Matches expectation",
+      "expected": "established",
+      "observed": "established",
+      "observed_at": "2026-12-20T04:01:15Z",
+      "age_seconds": 105.0
+    },
+    {
+      "check": "Site B optics",
+      "status": "pass",
+      "reason": "Matches expectation",
+      "expected": "up",
+      "observed": "up",
+      "observed_at": "2026-12-20T04:01:30Z",
+      "age_seconds": 90.0
+    }
+  ]
+}

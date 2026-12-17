@@ -1,0 +1,36 @@
+{
+  "status": "approved",
+  "reason": "The approval covers this exact restore impact.",
+  "approval_reviewer": "Fictional change reviewer",
+  "binding": {
+    "active_baseline_sha256": "efa2cb87c34b256b264feac30a4632400762c5dd890a17e346110bb8121a6a0d",
+    "restored_baseline_sha256": "f76802b263223c02233b23d490c3d84a3ef1f7772df3ebdc26ff92de08f3ea30",
+    "impact_sha256": "74d686b021c3ed7f798c225cc89958ff708e4736200e1d09b0ed532421604e73",
+    "recovery_option": "parallel-validation",
+    "minimum_slack_seconds": 120
+  },
+  "changed_binding_fields": [],
+  "impact": {
+    "status": "ready_for_review",
+    "active_baseline_sha256": "efa2cb87c34b256b264feac30a4632400762c5dd890a17e346110bb8121a6a0d",
+    "restored_baseline_sha256": "f76802b263223c02233b23d490c3d84a3ef1f7772df3ebdc26ff92de08f3ea30",
+    "changed_reports": [
+      "summary.json"
+    ],
+    "label_change": {
+      "file": "summary.json",
+      "path": "/report_title",
+      "before": "Two-site retry",
+      "after": "Two-site cutover"
+    },
+    "removed_handoff_checks": [],
+    "added_handoff_checks": [],
+    "rollback_slack": {
+      "option": "parallel-validation",
+      "active_seconds": 120,
+      "restored_seconds": 120,
+      "minimum_seconds": 120,
+      "shortfall_seconds": 0
+    }
+  }
+}
